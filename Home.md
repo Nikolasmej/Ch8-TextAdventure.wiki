@@ -6,4 +6,5 @@ Exercise 8.21
 -The Item class can create the string of the items description.
 -The game class is responsible for displaying the games’ text; therefore it should also print the items information.
 
-Map
+If Map does not display here, please see it in https://github.com/Nikolasmej/Ch8-TextAdventure
+file = Map.PNG
